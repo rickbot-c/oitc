@@ -4,6 +4,10 @@
 
 "One In The Chamber" is a fast-paced, top-down shooter game where you face off against waves of enemies. With only one bullet in your chamber at a time, every shot counts. After each shot, you must reload, making timing and accuracy crucial for survival. As you defeat enemies, you'll earn points that can be used to purchase upgrades for your character, such as increased speed, more ammo, and faster bullets.
 
+## Credits
+
+This game was originally created by **rick-bot**, a funny dude with great game design ideas! This version is an enhanced remake with improved UI layouts, collision systems, and visual polish while maintaining the core gameplay mechanics that make the game fun and challenging.
+
 ## Installation
 
 To play "One In The Chamber," you'll need to have Python and Pygame installed on your system.
